@@ -2,7 +2,7 @@
 - 👀 I’m interested in learning and developing projects 
 - 🌱 I’m currently learning software engineering 
 - 💞️ I’m looking to collaborate on ...innovationz and cyber security 
-- 📫 How to reach me ... email deogracoousssekilordgracejohns@gmail.com
+- 📫 How to reach me ... email ssekiziyivugrace55@gmail.com 
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 
